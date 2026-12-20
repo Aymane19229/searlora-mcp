@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.searlora/searlora",
+  "title": "Searlora",
+  "description": "What AI answers say about your SEO clients: mentions, citations and Search Console data.",
+  "version": "1.0.0",
+  "websiteUrl": "https://searlora.com/integrations/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://searlora.com/api/mcp"
+    }
+  ]
+}
